@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Register — ArizonaX</title>
+  <meta name="description" content="Create an ArizonaX account to save your cart, view orders, and shop securely." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'" />
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" /></noscript>
+  <link rel="preload" href="css/style.css" as="style" />
+  <link rel="stylesheet" href="css/style.css" media="print" onload="this.media='all'" />
+  <noscript><link rel="stylesheet" href="css/style.css" /></noscript>
+  <style>
+:root{--bg:#0b0b0b;--surface:#111;--surface-soft:#1a1a1a;--text:#f5f5f5;--muted:#bdbdbd;--accent:#ff7a18;--accent-soft:rgba(255,122,24,.15);--radius:24px;--shadow:0 20px 60px rgba(0,0,0,.24)}*,:after,:before{box-sizing:border-box}body{margin:0;font-family:'Inter',sans-serif;background:radial-gradient(circle at top,#171717 0,#0b0b0b 60%);color:var(--text);min-height:100vh}button,input{font:inherit}.navbar{position:sticky;top:0;z-index:50;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.9rem 1.25rem;width:min(100% - 2rem,1400px);margin:1rem auto 0;padding:1.2rem 1.5rem;background:linear-gradient(180deg,rgba(10,10,10,.98),rgba(6,6,6,.94));-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.06);border-radius:18px;box-shadow:0 18px 45px rgba(0,0,0,.35)}.brand{display:inline-flex;align-items:center;gap:.65rem;font-size:1.35rem;font-weight:700;letter-spacing:1px;color:var(--text);text-decoration:none}.nav-links{display:flex;align-items:center;gap:.75rem;flex:1 1 auto;justify-content:center;flex-wrap:wrap}.nav-button,.primary-button,.secondary-button{border:none;cursor:pointer;border-radius:999px;transition:transform .15s ease,background-color .15s ease;text-decoration:none}.nav-button,.secondary-button{background:0 0;color:var(--text);padding:.75rem 1rem}.nav-button:hover,.secondary-button:hover,.primary-button:hover{transform:translateY(-1px)}.primary-button{background:linear-gradient(135deg,var(--accent),#ff993f);color:#111;padding:.85rem 1.35rem;font-weight:600;display:inline-flex;align-items:center;justify-content:center}.nav-links a{text-decoration:none}.hamburger{display:none;flex-direction:column;gap:4px;background:0 0;border:none;cursor:pointer;padding:6px}.hamburger span{display:block;width:22px;height:2px;background:var(--text);border-radius:2px;transition:transform .25s ease,opacity .25s ease}.hamburger.is-active span:nth-child(1){transform:rotate(45deg) translate(4px,4px)}.hamburger.is-active span:nth-child(2){opacity:0}.hamburger.is-active span:nth-child(3){transform:rotate(-45deg) translate(4px,-4px)}.mobile-nav-overlay{position:fixed;inset:0;background:rgba(0,0,0,.7);z-index:60;opacity:0;visibility:hidden;transition:opacity .3s ease,visibility .3s ease}.mobile-nav-overlay.is-open{opacity:1;visibility:visible}.mobile-nav{position:fixed;top:0;left:0;bottom:0;width:300px;max-width:85vw;background:#0f0f0f;z-index:70;transform:translateX(-100%);transition:transform .35s cubic-bezier(.4,0,.2,1);padding:1.5rem;border-right:1px solid rgba(255,255,255,.06)}.mobile-nav.is-open{transform:translateX(0)}.mobile-nav-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:2rem}.mobile-nav-close{background:0 0;border:none;color:var(--text);font-size:2rem;cursor:pointer;line-height:1;padding:.25rem}.mobile-nav-links{display:grid;gap:.5rem}.mobile-nav-links .nav-button{padding:.85rem 1rem;border-radius:12px;font-size:1.05rem}.toast{position:fixed;bottom:1.5rem;right:1.5rem;padding:1rem 1.25rem;border-radius:16px;background:rgba(255,122,24,.95);color:#111;font-weight:600;box-shadow:var(--shadow)}.hidden{display:none!important}.auth-page{display:grid;place-items:center;min-height:calc(100vh - 100px);padding:2rem 1rem}.auth-panel{width:min(440px,100%);padding:2.5rem;border-radius:32px;background:var(--surface);border:1px solid rgba(255,255,255,.06);box-shadow:var(--shadow)}.auth-panel h1{margin:0 0 .35rem;font-size:1.75rem}.auth-panel>p{color:var(--muted);margin:0 0 1.75rem}.auth-page-form{display:grid;gap:1rem}.auth-page-form label{display:grid;gap:.35rem;color:var(--muted);font-size:.9rem}.auth-page-form input{padding:.85rem 1rem;border-radius:14px;border:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.05);color:var(--text)}.auth-page-form .primary-button{width:100%;padding:1rem!important;font-size:1rem!important;margin-top:.5rem}.auth-footnote{text-align:center;font-size:.9rem;color:var(--muted);margin:.5rem 0 0}.auth-footnote a{color:var(--accent);text-decoration:none;font-weight:600}@media(max-width:680px){.nav-links{justify-content:flex-start}.hamburger{display:flex}.navbar{width:calc(100% - 1rem);margin-top:.5rem;padding:1rem}.auth-panel{padding:2rem 1.5rem}}
+  </style>
+</head>
+<body>
+    <header class="navbar auth-navbar">
+      <div class="brand">ArizonaX</div>
+      <button class="hamburger" id="hamburgerBtn" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-links">
+        <a class="nav-button" href="index.html">Home</a>
+        <a class="nav-button" href="index.html#products">Products</a>
+        <a class="nav-button" href="orders.html">Orders</a>
+        <a class="nav-button" href="index.html#features">About Us</a>
+        <a class="nav-button" href="index.html#contact">Contact</a>
+        <a class="nav-button" href="login.html">Login</a>
+      </nav>
+      <div class="nav-actions">
+        <div class="profile-menu" id="profileMenu">
+          <a href="login.html" class="profile-button" id="profileButton" aria-haspopup="true" aria-expanded="false">
+            <span class="avatar" id="profileAvatar">A</span>
+            <span class="profile-compact-name" id="profileCompactName"></span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <aside class="mobile-nav-overlay" id="mobileNavOverlay" aria-hidden="true"></aside>
+    <nav class="mobile-nav" id="mobileNav" aria-hidden="true">
+      <div class="mobile-nav-header">
+        <span class="brand">ArizonaX</span>
+        <button class="mobile-nav-close" id="mobileNavClose" aria-label="Close menu">&times;</button>
+      </div>
+      <div class="mobile-nav-links">
+        <a class="nav-button" href="index.html">Home</a>
+        <a class="nav-button" href="index.html#products">Products</a>
+        <a class="nav-button" href="orders.html">Orders</a>
+        <a class="nav-button" href="index.html#features">About Us</a>
+        <a class="nav-button" href="index.html#contact">Contact</a>
+        <a class="nav-button" href="login.html">Login</a>
+      </div>
+    </nav>
+
+  <main class="auth-page">
+    <section class="auth-panel">
+      <h1>Create your account</h1>
+      <p>Register to save your cart, view orders, and shop securely.</p>
+
+      <form id="registerPageForm" class="auth-page-form">
+        <label for="pageRegisterUsername">Username</label>
+        <input id="pageRegisterUsername" type="text" placeholder="Username" required />
+
+        <label for="pageRegisterEmail">Email</label>
+        <input id="pageRegisterEmail" type="email" placeholder="Email" required />
+
+        <label for="pageRegisterPassword">Password</label>
+        <input id="pageRegisterPassword" type="password" placeholder="Password" required />
+
+        <label for="pageRegisterConfirm">Confirm Password</label>
+        <input id="pageRegisterConfirm" type="password" placeholder="Confirm Password" required />
+
+        <button type="submit" class="primary-button">Create Account</button>
+        <p class="auth-footnote">Already have an account? <a href="login.html">Login now</a>.</p>
+      </form>
+    </section>
+  </main>
+
+  <div id="messageToast" class="toast hidden"></div>
+  <script defer src="js/auth-system.js"></script>
+  <script defer src="js/auth.js"></script>
+  <script defer src="js/nav.js"></script>
+</body>
+</html>

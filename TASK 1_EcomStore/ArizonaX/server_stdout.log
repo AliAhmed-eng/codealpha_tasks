@@ -1,0 +1,564 @@
+◇ injected env (3) from .env // tip: ⌘ multiple files { path: ['.env.local', '.env'] }
+[SERVER] JWT_SECRET loaded: yes
+[SERVER] NODE_ENV: development
+Regenerated images for 50 products
+Server running at http://localhost:5000
+[REQUEST] GET /index.html
+[HTTP] GET /index.html 304 unknown
+[REQUEST] GET /css/style.css
+[REQUEST] GET /js/cart.js
+[HTTP] GET /css/style.css 304 unknown
+[HTTP] GET /js/cart.js 304 unknown
+[REQUEST] GET /js/app.js
+[HTTP] GET /js/app.js 304 unknown
+[REQUEST] GET /api/products
+[HTTP] GET /api/products 304 unknown
+[REQUEST] GET /api/auth/profile
+[AUTH ROUTE] GET /api/auth/profile
+[AUTH] Token found in cookie
+[AUTH] Token found in Authorization header
+[AUTH] Token received (first 50 chars): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Miwia...
+[AUTH] Decoded payload: {"id":2,"iat":1782212111,"exp":1782816911}
+[AUTH] Looking up user by id: 2 (type: number)
+[AUTH] User lookup result: NOT FOUND
+[AUTH] FAILURE: User with id 2 not found in database
+[HTTP] GET /api/auth/profile 401 application/json; charset=utf-8
+[REQUEST] GET /product.html?id=48
+[HTTP] GET /product.html?id=48 200 text/html; charset=utf-8
+[REQUEST] GET /css/style.css
+[REQUEST] GET /js/cart.js
+[REQUEST] GET /js/product.js
+[HTTP] GET /css/style.css 304 unknown
+[HTTP] GET /js/cart.js 304 unknown
+[HTTP] GET /js/product.js 304 unknown
+[REQUEST] GET /api/products/48
+[HTTP] GET /api/products/48 200 application/json; charset=utf-8
+[REQUEST] GET /api/products
+[HTTP] GET /api/products 304 unknown
+[REQUEST] POST /api/cart/add
+[AUTH] Token found in cookie
+[AUTH] Token received (first 50 chars): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Miwia...
+[AUTH] Decoded payload: {"id":2,"iat":1782212111,"exp":1782816911}
+[AUTH] Looking up user by id: 2 (type: number)
+[AUTH] User lookup result: NOT FOUND
+[AUTH] FAILURE: User with id 2 not found in database
+[HTTP] POST /api/cart/add 401 application/json; charset=utf-8
+[REQUEST] GET /cart.html
+[HTTP] GET /cart.html 200 text/html; charset=utf-8
+[REQUEST] GET /css/style.css
+[REQUEST] GET /js/cart.js
+[HTTP] GET /css/style.css 304 unknown
+[HTTP] GET /js/cart.js 304 unknown
+[REQUEST] GET /checkout.html
+[HTTP] GET /checkout.html 200 text/html; charset=utf-8
+[REQUEST] GET /css/style.css
+[REQUEST] GET /js/cart.js
+[HTTP] GET /css/style.css 304 unknown
+[HTTP] GET /js/cart.js 304 unknown
+[REQUEST] POST /api/orders/place
+[AUTH] Token found in cookie
+[AUTH] Token found in Authorization header
+[AUTH] Token received (first 50 chars): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Miwia...
+[AUTH] Decoded payload: {"id":2,"iat":1782212111,"exp":1782816911}
+[AUTH] Looking up user by id: 2 (type: number)
+[AUTH] User lookup result: NOT FOUND
+[AUTH] FAILURE: User with id 2 not found in database
+[HTTP] POST /api/orders/place 401 application/json; charset=utf-8
+[REQUEST] GET /login.html
+[HTTP] GET /login.html 200 text/html; charset=utf-8
+[REQUEST] GET /css/style.css
+[REQUEST] GET /js/auth.js
+[HTTP] GET /css/style.css 304 unknown
+[HTTP] GET /js/auth.js 200 text/javascript; charset=utf-8
+[REQUEST] POST /api/auth/login
+[AUTH ROUTE] POST /api/auth/login
+[AUTH] login attempt { body: { email: 'alioooahmed344@gmail.com', password: 'aloo123' } }
+[HTTP] POST /api/auth/login 401 application/json; charset=utf-8
+[REQUEST] POST /api/auth/register
+[AUTH ROUTE] POST /api/auth/register
+[AUTH] register attempt {
+  body: {
+    username: 'aloo',
+    email: 'alioooahmed344@gmail.com',
+    password: 'aloo123',
+    confirmPassword: 'aloo123'
+  }
+}
+[HTTP] POST /api/auth/register 200 application/json; charset=utf-8
+[REQUEST] GET /index.html
+[HTTP] GET /index.html 304 unknown
+[REQUEST] GET /css/style.css
+[REQUEST] GET /js/cart.js
+[HTTP] GET /css/style.css 304 unknown
+[HTTP] GET /js/cart.js 304 unknown
+[REQUEST] GET /js/app.js
+[HTTP] GET /js/app.js 304 unknown
+[REQUEST] GET /api/products
+[HTTP] GET /api/products 304 unknown
+[REQUEST] GET /api/auth/profile
+[AUTH ROUTE] GET /api/auth/profile
+[AUTH] Token found in cookie
+[AUTH] Token found in Authorization header
+[AUTH] Token received (first 50 chars): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Miwia...
+[AUTH] Decoded payload: {"id":2,"iat":1782298707,"exp":1782903507}
+[AUTH] Looking up user by id: 2 (type: number)
+[AUTH] User lookup result: found (id=2, email=alioooahmed344@gmail.com)
+[AUTH] SUCCESS: User authenticated: alioooahmed344@gmail.com
+[HTTP] GET /api/auth/profile 200 application/json; charset=utf-8
+[REQUEST] GET /cart.html
+[HTTP] GET /cart.html 304 unknown
+[REQUEST] GET /css/style.css
+[REQUEST] GET /js/cart.js
+[HTTP] GET /css/style.css 304 unknown
+[HTTP] GET /js/cart.js 304 unknown
+[REQUEST] GET /checkout.html
+[HTTP] GET /checkout.html 304 unknown
+[REQUEST] GET /css/style.css
+[REQUEST] GET /js/cart.js
+[HTTP] GET /css/style.css 304 unknown
+[HTTP] GET /js/cart.js 304 unknown
+[REQUEST] POST /api/orders/place
+[AUTH] Token found in cookie
+[AUTH] Token found in Authorization header
+[AUTH] Token received (first 50 chars): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Miwia...
+[AUTH] Decoded payload: {"id":2,"iat":1782298707,"exp":1782903507}
+[AUTH] Looking up user by id: 2 (type: number)
+[AUTH] User lookup result: found (id=2, email=alioooahmed344@gmail.com)
+[AUTH] SUCCESS: User authenticated: alioooahmed344@gmail.com
+[ORDERS] place payload {"address":"street 5, main road, US","city":"ISB","phone":"+92383899654","shippingAddress":"Aliooo Ahmed, street 5, main road, US, ISB, +92383899654","items":[{"id":49,"name":"ArizonaX Power Bank","price":59.99,"image":"data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22600%22%20viewBox%3D%220%200%20800%20600%22%3E%0A%20%20%3Cdefs%3E%0A%20%20%20%20%3ClinearGradient%20id%3D%22bgg201%22%20x1%3D%220%25%22%20y1%3D%220%25%22%20x2%3D%22100%25%22%20y2%3D%22100%25%22%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20style%3D%22stop-color%3Ahsl(201%2C30%25%2C8%25)%22%2F%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20style%3D%22stop-color%3Ahsl(177%2C25%25%2C12%25)%22%2F%3E%0A%20%20%20%20%3C%2FlinearGradient%3E%0A%20%20%20%20%3ClinearGradient%20id%3D%22glg201%22%20x1%3D%220%25%22%20y1%3D%220%25%22%20x2%3D%22100%25%22%20y2%3D%22100%25%22%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20style%3D%22stop-color%3Ahsl(201%2C60%25%2C50%25)%3Bstop-opacity%3A0.15%22%2F%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20style%3D%22stop-color%3Ahsl(177%2C50%25%2C40%25)%3Bstop-opacity%3A0.05%22%2F%3E%0A%20%20%20%20%3C%2FlinearGradient%3E%0A%20%20%3C%2Fdefs%3E%0A%20%20%3Crect%20width%3D%22800%22%20height%3D%22600%22%20fill%3D%22url(%23bgg201)%22%20rx%3D%220%22%2F%3E%0A%20%20%3Crect%20x%3D%2260%22%20y%3D%2260%22%20width%3D%22680%22%20height%3D%22480%22%20rx%3D%2220%22%20fill%3D%22none%22%20stroke%3D%22rgba(255%2C255%2C255%2C0.06)%22%20stroke-width%3D%221%22%2F%3E%0A%20%20%3Crect%20x%3D%22100%22%20y%3D%22140%22%20width%3D%22600%22%20height%3D%22320%22%20rx%3D%2216%22%20fill%3D%22url(%23glg201)%22%2F%3E%0A%20%20%3Ccircle%20cx%3D%22400%22%20cy%3D%22300%22%20r%3D%2280%22%20fill%3D%22none%22%20stroke%3D%22hsl(201%2C50%25%2C40%25)%22%20stroke-width%3D%221%22%20opacity%3D%220.3%22%2F%3E%0A%20%20%3Ccircle%20cx%3D%22400%22%20cy%3D%22300%22%20r%3D%2250%22%20fill%3D%22none%22%20stroke%3D%22hsl(177%2C40%25%2C35%25)%22%20stroke-width%3D%221%22%20opacity%3D%220.2%22%2F%3E%0A%20%20%3Ctext%20x%3D%22400%22%20y%3D%22270%22%20fill%3D%22%23ffffff%22%20font-family%3D%22Inter%2C%20sans-serif%22%20font-size%3D%2220%22%20font-weight%3D%22600%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20opacity%3D%220.9%22%3EArizonaX%20Power%20Bank%3C%2Ftext%3E%0A%20%20%3Ctext%20x%3D%22400%22%20y%3D%22330%22%20fill%3D%22rgba(255%2C255%2C255%2C0.35)%22%20font-family%3D%22Inter%2C%20sans-serif%22%20font-size%3D%2214%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%3EFront%20View%3C%2Ftext%3E%0A%20%20%3Ctext%20x%3D%22400%22%20y%3D%22560%22%20fill%3D%22rgba(255%2C255%2C255%2C0.2)%22%20font-family%3D%22Inter%2C%20sans-serif%22%20font-size%3D%2211%22%20letter-spacing%3D%222%22%20text-anchor%3D%22middle%22%3EARIZONAX%3C%2Ftext%3E%0A%3C%2Fsvg%3E","quantity":1},{"id":46,"name":"ArizonaX Toiletry Bag","price":36.99,"image":"data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22800%22%20height%3D%22600%22%20viewBox%3D%220%200%20800%20600%22%3E%0A%20%20%3Cdefs%3E%0A%20%20%20%20%3ClinearGradient%20id%3D%22bgg204%22%20x1%3D%220%25%22%20y1%3D%220%25%22%20x2%3D%22100%25%22%20y2%3D%22100%25%22%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20style%3D%22stop-color%3Ahsl(204%2C30%25%2C8%25)%22%2F%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20style%3D%22stop-color%3Ahsl(228%2C25%25%2C12%25)%22%2F%3E%0A%20%20%20%20%3C%2FlinearGradient%3E%0A%20%20%20%20%3ClinearGradient%20id%3D%22glg204%22%20x1%3D%220%25%22%20y1%3D%220%25%22%20x2%3D%22100%25%22%20y2%3D%22100%25%22%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20style%3D%22stop-color%3Ahsl(204%2C60%25%2C50%25)%3Bstop-opacity%3A0.15%22%2F%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20style%3D%22stop-color%3Ahsl(228%2C50%25%2C40%25)%3Bstop-opacity%3A0.05%22%2F%3E%0A%20%20%20%20%3C%2FlinearGradient%3E%0A%20%20%3C%2Fdefs%3E%0A%20%20%3Crect%20width%3D%22800%22%20height%3D%22600%22%20fill%3D%22url(%23bgg204)%22%20rx%3D%220%22%2F%3E%0A%20%20%3Crect%20x%3D%2260%22%20y%3D%2260%22%20width%3D%22680%22%20height%3D%22480%22%20rx%3D%2220%22%20fill%3D%22none%22%20stroke%3D%22rgba(255%2C255%2C255%2C0.06)%22%20stroke-width%3D%221%22%2F%3E%0A%20%20%3Crect%20x%3D%22100%22%20y%3D%22140%22%20width%3D%22600%22%20height%3D%22320%22%20rx%3D%2216%22%20fill%3D%22url(%23glg204)%22%2F%3E%0A%20%20%3Ccircle%20cx%3D%22400%22%20cy%3D%22300%22%20r%3D%2280%22%20fill%3D%22none%22%20stroke%3D%22hsl(204%2C50%25%2C40%25)%22%20stroke-width%3D%221%22%20opacity%3D%220.3%22%2F%3E%0A%20%20%3Ccircle%20cx%3D%22400%22%20cy%3D%22300%22%20r%3D%2250%22%20fill%3D%22none%22%20stroke%3D%22hsl(228%2C40%25%2C35%25)%22%20stroke-width%3D%221%22%20opacity%3D%220.2%22%2F%3E%0A%20%20%3Ctext%20x%3D%22400%22%20y%3D%22270%22%20fill%3D%22%23ffffff%22%20font-family%3D%22Inter%2C%20sans-serif%22%20font-size%3D%2220%22%20font-weight%3D%22600%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20opacity%3D%220.9%22%3EArizonaX%20Toiletry%20Bag%3C%2Ftext%3E%0A%20%20%3Ctext%20x%3D%22400%22%20y%3D%22330%22%20fill%3D%22rgba(255%2C255%2C255%2C0.35)%22%20font-family%3D%22Inter%2C%20sans-serif%22%20font-size%3D%2214%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%3EFront%20View%3C%2Ftext%3E%0A%20%20%3Ctext%20x%3D%22400%22%20y%3D%22560%22%20fill%3D%22rgba(255%2C255%2C255%2C0.2)%22%20font-family%3D%22Inter%2C%20sans-serif%22%20font-size%3D%2211%22%20letter-spacing%3D%222%22%20text-anchor%3D%22middle%22%3EARIZONAX%3C%2Ftext%3E%0A%3C%2Fsvg%3E","quantity":1},{"id":48,"name":"ArizonaX Laptop Sleeve","price":39.99,"image":"https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=800&h=600&fit=crop&q=85&auto=format","quantity":1}]}
+[ORDERS] authenticated user: 2
+[ORDERS] clientItems count: 3
+[ORDERS] mapping item: ArizonaX Power Bank productId: 49
+[ORDERS] mapping item: ArizonaX Toiletry Bag productId: 46
+[ORDERS] mapping item: ArizonaX Laptop Sleeve productId: 48
+[ORDERS] Creating order for user 2 total: 136.97
+[ORDERS] Created order id: 3
+[ORDERS] inserting order_item: ArizonaX Power Bank qty: 1 price: 59.99
+[ORDERS] inserting order_item: ArizonaX Toiletry Bag qty: 1 price: 36.99
+[ORDERS] inserting order_item: ArizonaX Laptop Sleeve qty: 1 price: 39.99
+[ORDERS] Order placed successfully: 3
+[HTTP] POST /api/orders/place 201 application/json; charset=utf-8
+[REQUEST] GET /orders.html
+[HTTP] GET /orders.html 304 unknown
+[REQUEST] GET /css/style.css
+[REQUEST] GET /js/cart.js
+[HTTP] GET /css/style.css 304 unknown
+[HTTP] GET /js/cart.js 304 unknown
+[REQUEST] GET /api/orders
+[AUTH] Token found in cookie
+[AUTH] Token found in Authorization header
+[AUTH] Token received (first 50 chars): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Miwia...
+[AUTH] Decoded payload: {"id":2,"iat":1782298707,"exp":1782903507}
+[AUTH] Looking up user by id: 2 (type: number)
+[AUTH] User lookup result: found (id=2, email=alioooahmed344@gmail.com)
+[AUTH] SUCCESS: User authenticated: alioooahmed344@gmail.com
+[HTTP] GET /api/orders 200 application/json; charset=utf-8
+[REQUEST] GET /index.html
+[HTTP] GET /index.html 304 unknown
+[REQUEST] GET /css/style.css
+[REQUEST] GET /js/cart.js
+[HTTP] GET /css/style.css 304 unknown
+[REQUEST] GET /js/app.js
+[HTTP] GET /js/cart.js 304 unknown
+[HTTP] GET /js/app.js 304 unknown
+[REQUEST] GET /api/products
+[HTTP] GET /api/products 304 unknown
+[REQUEST] GET /api/auth/profile
+[AUTH ROUTE] GET /api/auth/profile
+[AUTH] Token found in cookie
+[AUTH] Token found in Authorization header
+[AUTH] Token received (first 50 chars): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Miwia...
+[AUTH] Decoded payload: {"id":2,"iat":1782298707,"exp":1782903507}
+[AUTH] Looking up user by id: 2 (type: number)
+[AUTH] User lookup result: found (id=2, email=alioooahmed344@gmail.com)
+[AUTH] SUCCESS: User authenticated: alioooahmed344@gmail.com
+[HTTP] GET /api/auth/profile 304 unknown
+[REQUEST] GET /orders.html
+[HTTP] GET /orders.html 304 unknown
+[REQUEST] GET /css/style.css
+[REQUEST] GET /js/cart.js
+[HTTP] GET /css/style.css 304 unknown
+[HTTP] GET /js/cart.js 304 unknown
+[REQUEST] GET /api/orders
+[AUTH] Token found in cookie
+[AUTH] Token found in Authorization header
+[AUTH] Token received (first 50 chars): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Miwia...
+[AUTH] Decoded payload: {"id":2,"iat":1782298707,"exp":1782903507}
+[AUTH] Looking up user by id: 2 (type: number)
+[AUTH] User lookup result: found (id=2, email=alioooahmed344@gmail.com)
+[AUTH] SUCCESS: User authenticated: alioooahmed344@gmail.com
+[HTTP] GET /api/orders 304 unknown
+[REQUEST] GET /index.html
+[HTTP] GET /index.html 304 unknown
+[REQUEST] GET /css/style.css
+[REQUEST] GET /js/cart.js
+[REQUEST] GET /js/app.js
+[HTTP] GET /css/style.css 304 unknown
+[HTTP] GET /js/cart.js 304 unknown
+[HTTP] GET /js/app.js 304 unknown
+[REQUEST] GET /api/products
+[HTTP] GET /api/products 304 unknown
+[REQUEST] GET /api/auth/profile
+[AUTH ROUTE] GET /api/auth/profile
+[AUTH] Token found in cookie
+[AUTH] Token found in Authorization header
+[AUTH] Token received (first 50 chars): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Miwia...
+[AUTH] Decoded payload: {"id":2,"iat":1782298707,"exp":1782903507}
+[AUTH] Looking up user by id: 2 (type: number)
+[AUTH] User lookup result: found (id=2, email=alioooahmed344@gmail.com)
+[AUTH] SUCCESS: User authenticated: alioooahmed344@gmail.com
+[HTTP] GET /api/auth/profile 304 unknown
+[REQUEST] GET /index.html
+[HTTP] GET /index.html 304 unknown
+[REQUEST] GET /css/style.css
+[REQUEST] GET /js/cart.js
+[REQUEST] GET /js/app.js
+[HTTP] GET /css/style.css 304 unknown
+[HTTP] GET /js/cart.js 304 unknown
+[HTTP] GET /js/app.js 304 unknown
+[REQUEST] GET /api/products
+[HTTP] GET /api/products 304 unknown
+[REQUEST] GET /api/auth/profile
+[AUTH ROUTE] GET /api/auth/profile
+[AUTH] Token found in cookie
+[AUTH] Token found in Authorization header
+[AUTH] Token received (first 50 chars): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Miwia...
+[AUTH] Decoded payload: {"id":2,"iat":1782298707,"exp":1782903507}
+[AUTH] Looking up user by id: 2 (type: number)
+[AUTH] User lookup result: found (id=2, email=alioooahmed344@gmail.com)
+[AUTH] SUCCESS: User authenticated: alioooahmed344@gmail.com
+[HTTP] GET /api/auth/profile 304 unknown
+[REQUEST] GET /login.html
+[HTTP] GET /login.html 304 unknown
+[REQUEST] GET /css/style.css
+[REQUEST] GET /js/auth.js
+[HTTP] GET /css/style.css 304 unknown
+[HTTP] GET /js/auth.js 304 unknown
+[REQUEST] POST /api/auth/login
+[AUTH ROUTE] POST /api/auth/login
+[AUTH] login attempt { body: { email: 'alioooahmed344@gmail.com', password: 'aloo123' } }
+[HTTP] POST /api/auth/login 200 application/json; charset=utf-8
+[REQUEST] GET /index.html
+[HTTP] GET /index.html 304 unknown
+[REQUEST] GET /css/style.css
+[REQUEST] GET /js/app.js
+[REQUEST] GET /js/cart.js
+[HTTP] GET /css/style.css 304 unknown
+[HTTP] GET /js/app.js 304 unknown
+[HTTP] GET /js/cart.js 304 unknown
+[REQUEST] GET /api/products
+[HTTP] GET /api/products 304 unknown
+[REQUEST] GET /api/auth/profile
+[AUTH ROUTE] GET /api/auth/profile
+[AUTH] Token found in cookie
+[AUTH] Token found in Authorization header
+[AUTH] Token received (first 50 chars): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Miwia...
+[AUTH] Decoded payload: {"id":2,"iat":1782298764,"exp":1782903564}
+[AUTH] Looking up user by id: 2 (type: number)
+[AUTH] User lookup result: found (id=2, email=alioooahmed344@gmail.com)
+[AUTH] SUCCESS: User authenticated: alioooahmed344@gmail.com
+[HTTP] GET /api/auth/profile 304 unknown
+[REQUEST] GET /api/auth/profile
+[AUTH ROUTE] GET /api/auth/profile
+[AUTH] Token found in cookie
+[AUTH] Token found in Authorization header
+[AUTH] Token received (first 50 chars): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Miwia...
+[AUTH] Decoded payload: {"id":2,"iat":1782298764,"exp":1782903564}
+[AUTH] Looking up user by id: 2 (type: number)
+[AUTH] User lookup result: found (id=2, email=alioooahmed344@gmail.com)
+[AUTH] SUCCESS: User authenticated: alioooahmed344@gmail.com
+[HTTP] GET /api/auth/profile 304 unknown
+[REQUEST] GET /wishlist.html
+[HTTP] GET /wishlist.html 304 unknown
+[REQUEST] GET /css/style.css
+[REQUEST] GET /js/cart.js
+[HTTP] GET /css/style.css 304 unknown
+[REQUEST] GET /js/wishlist.js
+[HTTP] GET /js/cart.js 304 unknown
+[HTTP] GET /js/wishlist.js 304 unknown
+[REQUEST] GET /api/products
+[HTTP] GET /api/products 304 unknown
+[REQUEST] GET /index.html
+[HTTP] GET /index.html 304 unknown
+[REQUEST] GET /css/style.css
+[REQUEST] GET /js/cart.js
+[REQUEST] GET /js/app.js
+[HTTP] GET /css/style.css 304 unknown
+[HTTP] GET /js/cart.js 304 unknown
+[HTTP] GET /js/app.js 304 unknown
+[REQUEST] GET /api/products
+[HTTP] GET /api/products 304 unknown
+[REQUEST] GET /api/auth/profile
+[AUTH ROUTE] GET /api/auth/profile
+[AUTH] Token found in cookie
+[AUTH] Token found in Authorization header
+[AUTH] Token received (first 50 chars): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Miwia...
+[AUTH] Decoded payload: {"id":2,"iat":1782298764,"exp":1782903564}
+[AUTH] Looking up user by id: 2 (type: number)
+[AUTH] User lookup result: found (id=2, email=alioooahmed344@gmail.com)
+[AUTH] SUCCESS: User authenticated: alioooahmed344@gmail.com
+[HTTP] GET /api/auth/profile 304 unknown
+[REQUEST] GET /wishlist.html
+[HTTP] GET /wishlist.html 304 unknown
+[REQUEST] GET /css/style.css
+[REQUEST] GET /js/cart.js
+[REQUEST] GET /js/wishlist.js
+[HTTP] GET /css/style.css 304 unknown
+[HTTP] GET /js/cart.js 304 unknown
+[HTTP] GET /js/wishlist.js 304 unknown
+[REQUEST] GET /api/products
+[HTTP] GET /api/products 304 unknown
+[REQUEST] GET /product.html?id=49
+[HTTP] GET /product.html?id=49 200 text/html; charset=utf-8
+[REQUEST] GET /css/style.css
+[REQUEST] GET /js/cart.js
+[REQUEST] GET /js/product.js
+[HTTP] GET /css/style.css 304 unknown
+[HTTP] GET /js/cart.js 304 unknown
+[HTTP] GET /js/product.js 304 unknown
+[REQUEST] GET /api/products/49
+[HTTP] GET /api/products/49 304 unknown
+[REQUEST] GET /api/products
+[HTTP] GET /api/products 304 unknown
+[REQUEST] GET /wishlist.html
+[HTTP] GET /wishlist.html 304 unknown
+[REQUEST] GET /css/style.css
+[HTTP] GET /css/style.css 304 unknown
+[REQUEST] GET /js/cart.js
+[REQUEST] GET /js/wishlist.js
+[HTTP] GET /js/cart.js 304 unknown
+[HTTP] GET /js/wishlist.js 304 unknown
+[REQUEST] GET /api/products
+[HTTP] GET /api/products 304 unknown
+[REQUEST] GET /index.html
+[HTTP] GET /index.html 304 unknown
+[REQUEST] GET /css/style.css
+[REQUEST] GET /js/cart.js
+[REQUEST] GET /js/app.js
+[HTTP] GET /css/style.css 304 unknown
+[HTTP] GET /js/cart.js 304 unknown
+[HTTP] GET /js/app.js 304 unknown
+[REQUEST] GET /api/products
+[HTTP] GET /api/products 304 unknown
+[REQUEST] GET /api/auth/profile
+[AUTH ROUTE] GET /api/auth/profile
+[AUTH] Token found in cookie
+[AUTH] Token found in Authorization header
+[AUTH] Token received (first 50 chars): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Miwia...
+[AUTH] Decoded payload: {"id":2,"iat":1782298764,"exp":1782903564}
+[AUTH] Looking up user by id: 2 (type: number)
+[AUTH] User lookup result: found (id=2, email=alioooahmed344@gmail.com)
+[AUTH] SUCCESS: User authenticated: alioooahmed344@gmail.com
+[HTTP] GET /api/auth/profile 304 unknown
+[REQUEST] GET /index.html
+[HTTP] GET /index.html 200 text/html; charset=utf-8
+[REQUEST] GET /css/style.css
+[REQUEST] GET /js/cart.js
+[REQUEST] GET /js/app.js
+[HTTP] GET /js/cart.js 304 unknown
+[HTTP] GET /css/style.css 200 text/css; charset=utf-8
+[HTTP] GET /js/app.js 200 text/javascript; charset=utf-8
+[REQUEST] GET /api/products
+[HTTP] GET /api/products 304 unknown
+[REQUEST] GET /api/auth/profile
+[AUTH ROUTE] GET /api/auth/profile
+[AUTH] Token found in cookie
+[AUTH] Token found in Authorization header
+[AUTH] Token received (first 50 chars): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Miwia...
+[AUTH] Decoded payload: {"id":2,"iat":1782298764,"exp":1782903564}
+[AUTH] Looking up user by id: 2 (type: number)
+[AUTH] User lookup result: found (id=2, email=alioooahmed344@gmail.com)
+[AUTH] SUCCESS: User authenticated: alioooahmed344@gmail.com
+[HTTP] GET /api/auth/profile 304 unknown
+[REQUEST] GET /index.html
+[HTTP] GET /index.html 304 unknown
+[REQUEST] GET /css/style.css
+[REQUEST] GET /js/cart.js
+[REQUEST] GET /js/app.js
+[HTTP] GET /css/style.css 304 unknown
+[HTTP] GET /js/cart.js 304 unknown
+[HTTP] GET /js/app.js 304 unknown
+[REQUEST] GET /api/products
+[HTTP] GET /api/products 304 unknown
+[REQUEST] GET /api/auth/profile
+[AUTH ROUTE] GET /api/auth/profile
+[AUTH] Token found in cookie
+[AUTH] Token found in Authorization header
+[AUTH] Token received (first 50 chars): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Miwia...
+[AUTH] Decoded payload: {"id":2,"iat":1782298764,"exp":1782903564}
+[AUTH] Looking up user by id: 2 (type: number)
+[AUTH] User lookup result: found (id=2, email=alioooahmed344@gmail.com)
+[AUTH] SUCCESS: User authenticated: alioooahmed344@gmail.com
+[HTTP] GET /api/auth/profile 304 unknown
+[REQUEST] GET /css/style.css
+[HTTP] GET /css/style.css 304 unknown
+[REQUEST] GET /.well-known/appspecific/com.chrome.devtools.json
+[HTTP] GET /.well-known/appspecific/com.chrome.devtools.json 404 application/json; charset=utf-8
+[REQUEST] GET /.well-known/appspecific/com.chrome.devtools.json
+[HTTP] GET /.well-known/appspecific/com.chrome.devtools.json 404 application/json; charset=utf-8
+[REQUEST] GET /product.html?id=10
+[HTTP] GET /product.html?id=10 200 text/html; charset=utf-8
+[REQUEST] GET /css/style.css
+[HTTP] GET /css/style.css 304 unknown
+[REQUEST] GET /js/cart.js
+[REQUEST] GET /js/product.js
+[HTTP] GET /js/cart.js 304 unknown
+[HTTP] GET /js/product.js 304 unknown
+[REQUEST] GET /api/products/10
+[HTTP] GET /api/products/10 200 application/json; charset=utf-8
+[REQUEST] GET /api/products
+[HTTP] GET /api/products 304 unknown
+[REQUEST] GET /product.html?id=34
+[HTTP] GET /product.html?id=34 200 text/html; charset=utf-8
+[REQUEST] GET /css/style.css
+[REQUEST] GET /js/cart.js
+[REQUEST] GET /js/product.js
+[HTTP] GET /css/style.css 304 unknown
+[HTTP] GET /js/cart.js 304 unknown
+[HTTP] GET /js/product.js 304 unknown
+[REQUEST] GET /api/products/34
+[HTTP] GET /api/products/34 200 application/json; charset=utf-8
+[REQUEST] GET /api/products
+[HTTP] GET /api/products 304 unknown
+[REQUEST] GET /index.html
+[HTTP] GET /index.html 304 unknown
+[REQUEST] GET /css/style.css
+[REQUEST] GET /js/cart.js
+[REQUEST] GET /js/app.js
+[HTTP] GET /css/style.css 304 unknown
+[HTTP] GET /js/cart.js 304 unknown
+[HTTP] GET /js/app.js 304 unknown
+[REQUEST] GET /api/products
+[HTTP] GET /api/products 304 unknown
+[REQUEST] GET /api/auth/profile
+[AUTH ROUTE] GET /api/auth/profile
+[AUTH] Token found in cookie
+[AUTH] Token found in Authorization header
+[AUTH] Token received (first 50 chars): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Miwia...
+[AUTH] Decoded payload: {"id":2,"iat":1782298764,"exp":1782903564}
+[AUTH] Looking up user by id: 2 (type: number)
+[AUTH] User lookup result: found (id=2, email=alioooahmed344@gmail.com)
+[AUTH] SUCCESS: User authenticated: alioooahmed344@gmail.com
+[HTTP] GET /api/auth/profile 304 unknown
+[REQUEST] GET /index.html
+[HTTP] GET /index.html 200 text/html; charset=utf-8
+[REQUEST] GET /css/style.css
+[REQUEST] GET /js/cart.js
+[REQUEST] GET /js/app.js
+[HTTP] GET /css/style.css 304 unknown
+[HTTP] GET /js/cart.js 304 unknown
+[HTTP] GET /js/app.js 200 text/javascript; charset=utf-8
+[REQUEST] GET /api/products
+[HTTP] GET /api/products 304 unknown
+[REQUEST] GET /api/auth/profile
+[AUTH ROUTE] GET /api/auth/profile
+[AUTH] Token found in cookie
+[AUTH] Token found in Authorization header
+[AUTH] Token received (first 50 chars): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Miwia...
+[AUTH] Decoded payload: {"id":2,"iat":1782298764,"exp":1782903564}
+[AUTH] Looking up user by id: 2 (type: number)
+[AUTH] User lookup result: found (id=2, email=alioooahmed344@gmail.com)
+[AUTH] SUCCESS: User authenticated: alioooahmed344@gmail.com
+[HTTP] GET /api/auth/profile 304 unknown
+[REQUEST] POST /api/auth/logout
+[AUTH ROUTE] POST /api/auth/logout
+[HTTP] POST /api/auth/logout 200 application/json; charset=utf-8
+[REQUEST] GET /login.html
+[HTTP] GET /login.html 304 unknown
+[REQUEST] GET /css/style.css
+[REQUEST] GET /js/auth.js
+[HTTP] GET /css/style.css 304 unknown
+[HTTP] GET /js/auth.js 304 unknown
+[REQUEST] POST /api/auth/login
+[AUTH ROUTE] POST /api/auth/login
+[AUTH] login attempt { body: { email: 'alioooahmed344@gmail.com', password: 'aloo123' } }
+[HTTP] POST /api/auth/login 200 application/json; charset=utf-8
+[REQUEST] GET /index.html
+[HTTP] GET /index.html 304 unknown
+[REQUEST] GET /css/style.css
+[REQUEST] GET /js/cart.js
+[REQUEST] GET /js/app.js
+[HTTP] GET /css/style.css 304 unknown
+[HTTP] GET /js/cart.js 304 unknown
+[HTTP] GET /js/app.js 304 unknown
+[REQUEST] GET /api/products
+[HTTP] GET /api/products 304 unknown
+[REQUEST] GET /api/auth/profile
+[AUTH ROUTE] GET /api/auth/profile
+[AUTH] Token found in cookie
+[AUTH] Token found in Authorization header
+[AUTH] Token received (first 50 chars): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Miwia...
+[AUTH] Decoded payload: {"id":2,"iat":1782299396,"exp":1782904196}
+[AUTH] Looking up user by id: 2 (type: number)
+[AUTH] User lookup result: found (id=2, email=alioooahmed344@gmail.com)
+[AUTH] SUCCESS: User authenticated: alioooahmed344@gmail.com
+[HTTP] GET /api/auth/profile 304 unknown
+[REQUEST] GET /index.html
+[HTTP] GET /index.html 304 unknown
+[REQUEST] GET /css/style.css
+[REQUEST] GET /js/cart.js
+[REQUEST] GET /js/app.js
+[HTTP] GET /js/cart.js 304 unknown
+[HTTP] GET /css/style.css 200 text/css; charset=utf-8
+[HTTP] GET /js/app.js 200 text/javascript; charset=utf-8
+[REQUEST] GET /api/products
+[HTTP] GET /api/products 304 unknown
+[REQUEST] GET /api/auth/profile
+[AUTH ROUTE] GET /api/auth/profile
+[AUTH] Token found in cookie
+[AUTH] Token found in Authorization header
+[AUTH] Token received (first 50 chars): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Miwia...
+[AUTH] Decoded payload: {"id":2,"iat":1782299396,"exp":1782904196}
+[AUTH] Looking up user by id: 2 (type: number)
+[AUTH] User lookup result: found (id=2, email=alioooahmed344@gmail.com)
+[AUTH] SUCCESS: User authenticated: alioooahmed344@gmail.com
+[HTTP] GET /api/auth/profile 304 unknown
+[REQUEST] GET /account-settings.html
+[HTTP] GET /account-settings.html 200 text/html; charset=utf-8
+[REQUEST] GET /css/style.css
+[HTTP] GET /css/style.css 304 unknown
+[REQUEST] GET /api/auth/profile
+[AUTH ROUTE] GET /api/auth/profile
+[AUTH] Token found in cookie
+[AUTH] Token found in Authorization header
+[AUTH] Token received (first 50 chars): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Miwia...
+[AUTH] Decoded payload: {"id":2,"iat":1782299396,"exp":1782904196}
+[AUTH] Looking up user by id: 2 (type: number)
+[AUTH] User lookup result: found (id=2, email=alioooahmed344@gmail.com)
+[AUTH] SUCCESS: User authenticated: alioooahmed344@gmail.com
+[HTTP] GET /api/auth/profile 304 unknown
+[REQUEST] PUT /api/auth/profile
+[AUTH ROUTE] PUT /api/auth/profile
+[HTTP] PUT /api/auth/profile 404 application/json; charset=utf-8
+[REQUEST] PUT /api/auth/profile
+[AUTH ROUTE] PUT /api/auth/profile
+[HTTP] PUT /api/auth/profile 404 application/json; charset=utf-8
+[REQUEST] PUT /api/auth/profile
+[AUTH ROUTE] PUT /api/auth/profile
+[HTTP] PUT /api/auth/profile 404 application/json; charset=utf-8
+[REQUEST] PUT /api/auth/profile
+[AUTH ROUTE] PUT /api/auth/profile
+[HTTP] PUT /api/auth/profile 404 application/json; charset=utf-8
+[REQUEST] PUT /api/auth/profile
+[AUTH ROUTE] PUT /api/auth/profile
+[HTTP] PUT /api/auth/profile 404 application/json; charset=utf-8
+[REQUEST] GET /index.html
+[HTTP] GET /index.html 304 unknown
+[REQUEST] GET /css/style.css
+[REQUEST] GET /js/cart.js
+[REQUEST] GET /js/app.js
+[HTTP] GET /css/style.css 304 unknown
+[HTTP] GET /js/cart.js 304 unknown
+[HTTP] GET /js/app.js 304 unknown
+[REQUEST] GET /api/products
+[HTTP] GET /api/products 304 unknown
+[REQUEST] GET /api/auth/profile
+[AUTH ROUTE] GET /api/auth/profile
+[AUTH] Token found in cookie
+[AUTH] Token found in Authorization header
+[AUTH] Token received (first 50 chars): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Miwia...
+[AUTH] Decoded payload: {"id":2,"iat":1782299396,"exp":1782904196}
+[AUTH] Looking up user by id: 2 (type: number)
+[AUTH] User lookup result: found (id=2, email=alioooahmed344@gmail.com)
+[AUTH] SUCCESS: User authenticated: alioooahmed344@gmail.com
+[HTTP] GET /api/auth/profile 304 unknown
